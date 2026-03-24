@@ -1,5 +1,6 @@
 {
   "name": "@mikro-orm/reproduction",
+  "type": "module",
   "private": true,
   "description": "",
   "main": "index.js",
